@@ -1,0 +1,72 @@
+.contact-bg {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Dark overlay */
+.contact-overlay {
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  text-align: center;
+}
+
+/* Heading */
+.contact-overlay h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+/* Contact info */
+.contact-info p {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+/* Form */
+.form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+}
+
+.form input,
+.form textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.form textarea {
+  height: 100px;
+}
+
+/* Button */
+.form button {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: orange;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background-color: darkorange;
+  transform: scale(1.05);
+}

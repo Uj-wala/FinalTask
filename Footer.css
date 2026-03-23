@@ -1,0 +1,33 @@
+.footer {
+  background-color: #05182c; /* Nice blue color */
+  color: white;
+
+  padding: 40px 20px 10px;
+}
+
+/* top section */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer h3, .footer h4 {
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* bottom line */
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #4a4141;
+  padding-top: 10px;
+  font-size: 13px;
+}

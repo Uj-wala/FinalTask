@@ -1,0 +1,42 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centered all components */
+  padding: 25px 20px 12px; /* Reduced top padding to move data up slightly */
+  background-color: transparent; /* Removed background color */
+  position: absolute; /* Overlay the header over the image */
+  width: 100%;
+  box-sizing: border-box;
+  top: 0; /* Kept at the top */
+  left: 0;
+  z-index: 100;
+}
+
+/* Logo text */
+.logo {
+  color: white;
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+  margin-right: 150px;
+}
+
+/* Menu wrapper */
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+/* Links */
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.menu a:hover {
+  border-bottom: 2px solid white;
+}

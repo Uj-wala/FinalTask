@@ -1,0 +1,42 @@
+body {
+    background-color: rgb(174, 173, 173);
+}
+
+
+.Rooms {
+    padding: 20px;
+    text-align: center;
+}
+
+.grid {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card button {
+    background: #0071c2;
+    color: white;
+    padding: 10px;
+    border: none;
+    margin: 10px;
+    border-radius: 6px;
+}

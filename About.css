@@ -1,0 +1,32 @@
+/* FULL BACKGROUND IMAGE */
+.about-bg {
+  height: 100vh;               /* full screen */
+  width: 100%;
+  background-size: cover;      /* fill screen */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* DARK OVERLAY FOR TEXT VISIBILITY */
+.about-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.about-overlay h1 {
+  font-size: 50px;
+}
+
+.about-overlay p {
+  max-width: 600px;
+  margin-top: 10px;
+  font-size: 20px;
+}
